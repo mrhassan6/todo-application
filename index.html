@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>My Daily Tasks</h1>
+    </header>
+
+    <main class="container">
+        <section>
+            <form class="task-form">
+                <input type="text" placeholder="Enter task title" required>
+                <input type="date" required>
+                <select>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section class="filters">
+            <button type="button" class="active">All</button>
+            <button type="button">Active</button>
+            <button type="button">Completed</button>
+        </section>
+
+        <section>
+            <ul class="task-list">
+                <li class="task-item">
+                    <input type="checkbox">
+                    <span class="title">Finish HTML structure</span>
+                    <span class="priority high">High</span>
+                    <span class="date">2026-12-27</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+
+                <li class="task-item completed">
+                    <input type="checkbox" checked>
+                    <span class="title">Watch week 1 lecture</span>
+                    <span class="priority medium">Medium</span>
+                    <span class="date">2026-12-25</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+
+                <li class="task-item">
+                    <input type="checkbox">
+                    <span class="title">Add CSS styling</span>
+                    <span class="priority high">High</span>
+                    <span class="date">2026-12-28</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+
+                <li class="task-item">
+                    <input type="checkbox">
+                    <span class="title">Make page responsive</span>
+                    <span class="priority medium">Medium</span>
+                    <span class="date">2026-12-29</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+
+                <li class="task-item completed">
+                    <input type="checkbox" checked>
+                    <span class="title">Install Git on PC</span>
+                    <span class="priority low">Low</span>
+                    <span class="date">2026-12-24</span>
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>My Daily Tasks - Todo Application</p>
+    </footer>
+</body>
+</html>
